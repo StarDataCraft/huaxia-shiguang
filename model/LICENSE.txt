@@ -22,3 +22,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+----------------------------------------------------------------
+ear.onnx / ear.txt：语音识别模型 Paraformer（阿里巴巴达摩院），Apache License 2.0
+  原模型 https://www.modelscope.cn/models/iic/speech_paraformer_asr_nat-zh-cn-16k-common-vocab8358-tensorflow1
+  ONNX 转换来自 sherpa-onnx 项目 sherpa-onnx-paraformer-zh-small-2024-03-09（https://github.com/k2-fsa/sherpa-onnx），未改动，仅改了文件名。
+  许可全文 https://www.apache.org/licenses/LICENSE-2.0
+ort.js / ort-wasm-simd-threaded.*：ONNX Runtime Web（Microsoft），MIT License  https://github.com/microsoft/onnxruntime
